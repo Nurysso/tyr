@@ -2,6 +2,11 @@
 
 # Tyr
 
+**Linux desktop extension:** [Личный порядок — запуск, возможности и проверки](desktop/README.md).
+Отдельное Qt-приложение с рекомендациями пользовательских папок, локальным ML,
+чтением PDF/DOCX/TXT, подтверждением перемещений и журналом отмены.
+Исходный Rust CLI ниже сохранён; desktop-модуль не запускает его как backend.
+
 **A blazingly fast, local file organizer with extension categorization, filename similarity matching, and ML-powered content clustering.**
 
 [![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
