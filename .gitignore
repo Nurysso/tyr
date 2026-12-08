@@ -3,3 +3,9 @@ testScript.sh
 build/
 pkg/
 tyr-*
+desktop/.venv/
+desktop/*.egg-info/
+**/__pycache__/
+**/.pytest_cache/
+desktop/demo-data/
+desktop/artifacts/
